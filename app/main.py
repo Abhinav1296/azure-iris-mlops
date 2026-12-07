@@ -117,7 +117,7 @@ def run_inference(features: IrisFeatures) -> PredictionResponse:
 # --- 5. Root & Kubernetes Health Probes ---
 @app.get("/", tags=["Health"])
 def read_root():
-    return {"message": "Welcome to the Azure Iris ML + CRUD API"}
+    return {"message": "Welcome to the Azure Iris ML + CRUD API v2 (CI/CD Deployed)"}
 
 
 @app.get("/live_check", tags=["Probes"])
